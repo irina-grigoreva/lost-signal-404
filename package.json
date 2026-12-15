@@ -1,0 +1,10 @@
+{
+  "name": "lost-signal-404",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Volumetric particle 404 that reconstructs itself, wired into a routed data grid (raw WebGL + Canvas 2D + GSAP)",
+  "scripts": { "dev": "vite", "build": "tsc --noEmit && vite build", "preview": "vite preview" },
+  "dependencies": { "gsap": "^3.13.0" },
+  "devDependencies": { "typescript": "^5.9.3", "vite": "^7.1.12" }
+}

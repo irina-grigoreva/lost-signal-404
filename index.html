@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lost Signal 404</title>
+<style>
+html,body{margin:0;background:#04101f;color:#e8f1fb;font-family:system-ui,sans-serif}
+.nf{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:grid;background:radial-gradient(90% 90% at 72% 46%,#0b2548 0%,#071a33 48%,#04101f 100%)}
+.nf__grid{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.nf__fade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to right,rgba(4,16,31,.9) 0%,rgba(4,16,31,.72) 26%,rgba(4,16,31,.25) 46%,transparent 62%)}
+.nf__copy{position:relative;z-index:3;align-self:center;padding:0 clamp(24px,6vw,96px);max-width:520px}
+.nf__copy .eyebrow{letter-spacing:.14em;font-size:12px;text-transform:uppercase;color:#a9d3f3}
+.nf__copy h1{font-size:clamp(40px,5vw,72px);line-height:1.02;margin:14px 0}
+.nf__copy h1 span{color:#9fb0c8}
+.nf__copy p{opacity:.75;line-height:1.6}
+.nf__copy a{display:inline-block;margin-top:18px;padding:14px 22px;background:#d33a3a;color:#fff;text-decoration:none;font-weight:600}
+.nf__digits{position:absolute;inset:0 0 0 38%;width:62%;height:100%;z-index:2;pointer-events:none}
+@media (max-width:760px){.nf{display:block}.nf__digits{position:relative;inset:auto;width:100%;height:clamp(210px,56vw,360px);display:block;margin:0 0 64px}}
+</style>
+</head>
+<body>
+<section id="hero" class="nf">
+  <canvas id="grid" class="nf__grid" aria-hidden="true"></canvas>
+  <div class="nf__fade" aria-hidden="true"></div>
+  <div class="nf__copy">
+    <p class="eyebrow">Error / 404</p>
+    <h1>Off the <span>Data Grid.</span></h1>
+    <p>The page you are looking for is no longer available or may have moved.</p>
+    <a href="/">Back to Homepage</a>
+  </div>
+  <canvas id="digits" class="nf__digits" aria-hidden="true"></canvas>
+</section>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
