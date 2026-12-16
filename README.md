@@ -4,9 +4,13 @@ A volumetric particle 404 that reconstructs itself, wired into a routed data gri
 
 ![Lost Signal 404 preview](preview.gif)
 
+| Dark | Light |
+|---|---|
+| ![Dark theme](preview.png) | ![Light theme](preview-light.png) |
+
 ![WebGL](https://img.shields.io/badge/WebGL-0b1d3a?style=flat-square) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-0b1d3a?style=flat-square) ![GSAP](https://img.shields.io/badge/GSAP-0b1d3a?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-eef84b?style=flat-square)
 
-<!-- Live demo: add your deployed link here once the demo is online. -->
+**[Live demo →](https://irina-grigoreva.github.io/lost-signal-404/)**
 
 A volumetric particle 404 that reconstructs itself and is wired into a routed data grid. Raw WebGL draws the digits, Canvas 2D draws the grid and GSAP times the sequence. Built for an error-page hero.
 
@@ -16,6 +20,7 @@ A volumetric particle 404 that reconstructs itself and is wired into a routed da
 - The pointer wakes the particles; signals along routes wake them too
 - Adaptive quality for phones and weak devices
 - 2D fallback when WebGL is unavailable
+- Dark and light themes with a switch in the demo
 
 ## Quick start
 
